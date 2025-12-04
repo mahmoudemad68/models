@@ -1,0 +1,5 @@
+.vscode/
+3- decision-trees-random-forest-for-beginners.ipynb
+__pycache__/
+pyrightconfig.json
+requirements.txt
